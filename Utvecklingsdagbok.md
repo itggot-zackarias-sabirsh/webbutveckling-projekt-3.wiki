@@ -8,7 +8,7 @@ Jag missade uppstartslektionen så jag ligger lite efter.
 Vad ska jag göra nästa gång?
 Jag ska börja webbutveckla mobila versionen.
 
-# 2019-03-7
+# 2019-03-14
 Vad har gått bra?
 Jag har varit väldigt produktiv och implementerat hela index.html för mobil. La även in en hamburgare. Har spenderat mycket tid att anpassa bilder för mobil.
 
