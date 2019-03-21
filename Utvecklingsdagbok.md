@@ -15,5 +15,12 @@ Jag har varit väldigt produktiv och implementerat hela index.html för mobil. L
 Vad har gått dåligt?
 Inga större problem idag.
 
+# 2019-03-21
+Vad har gått bra?
+Jag har optimerat hamburgermenyn med mycket snygga animationer. Jag har optimerat sidan och bilderna så att de ser bra ut på alla olika mobila enheter. Jar här även lärt mig om ::befrore och after pseudoclasser som jag använt för att snygga till det lite.
+
+Vad har gått dåligt?
+Inga större problem idag.
+
 Vad ska jag göra nästa gång?
-Jag ska fortsätta webbutveckla mobila versionen.
+Jag ska jobba hemma med den mobila versionen. Mitt mål är att kunna gå på desktop nästa vecka.
