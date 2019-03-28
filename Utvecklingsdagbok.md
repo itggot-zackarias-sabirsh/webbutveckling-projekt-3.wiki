@@ -25,12 +25,13 @@ Inga större problem idag.
 Vad ska jag göra nästa gång?
 Jag ska jobba hemma med den mobila versionen. Mitt mål är att kunna gå på desktop nästa vecka.
 
-# 2019-03-27
+# 2019-03-28
 Vad har gått bra?
-Jag jobbade hemma med shop-sidan där man kan välja mellan olika tröjor. Den är hel klar designmässigt, men kommer kräva lite mer JS för funktionalitet.
+Jag jobbade hemma och på lektionen med shop-sidan där man kan välja mellan olika tröjor. Den är hel klar designmässigt, men kommer kräva lite mer JS för funktionalitet. Jag blev klar med kundvagnen. Allt som återstår nu är desktopversionen som ja ska göra hemma.
 
 Vad har gått dåligt?
 Inga större problem idag.
 
 Vad ska jag göra nästa gång?
-Göra klart mobila versionen och sedan ge mig på desktop.
+Ikväll ska jag ge mig på desktop.
+
