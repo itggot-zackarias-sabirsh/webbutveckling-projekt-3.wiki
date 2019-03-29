@@ -2,4 +2,4 @@ Welcome to the webbutveckling-projekt-3 wiki!
 
 Självreflektion i slutet av utvecklingsdagbok.
 
-Video av hemsida finns is misc.
+Video av hemsida mailas till david.
